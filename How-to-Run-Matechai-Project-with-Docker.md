@@ -8,7 +8,7 @@ _In the project root, create a file named .env and paste the variables (ask team
 _Place this file at:
  backend/matechai/src/main/resources/application-secret.properties_
 
-## 4. docker compose up --build
+## 4. `docker compose up --build`
 
 
 * Backend → http://localhost:8080/
